@@ -1,0 +1,873 @@
+nth      paddr      vaddr len size section type    string                                                                                                             
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  0 0x00000051 0x00000051   9   10         ascii   \b\b\b\t\a\r\a\a\f
+  1 0x00000062 0x00000062   4    5         ascii   \n\n\v\f
+  2 0x000001a1 0x000001a1   4    4         ascii   9!!'
+  3 0x00000203 0x00000203   4    5         ascii   \r!Y+
+  4 0x000002b3 0x000002b3   4    4         ascii   9!+'
+  5 0x000002bb 0x000002bb   4    6         utf8    !78ì blocks=Basic Latin,Latin-1 Supplement
+  6 0x000002d4 0x000002d4   4    4         ascii   9!5'
+  7 0x000002dc 0x000002dc   4    6         utf8    !O8ì blocks=Basic Latin,Latin-1 Supplement
+  8 0x000002fe 0x000002fe   4    4         ascii   9!\r'
+  9 0x00000306 0x00000306   6    6         ascii   !a8:`8
+ 10 0x00000319 0x00000319   5    5         ascii   \t~ "!
+ 11 0x000003c0 0x000003c0   5    5         ascii   D$:\a)
+ 12 0x000003fc 0x000003fc   4    5         ascii   2\a)>
+ 13 0x00000409 0x00000409   5    5         ascii   >v2\rD
+ 14 0x00000420 0x00000420   4    5         ascii    {!=
+ 15 0x0000045d 0x0000045d   5    5         ascii   >n2\rD
+ 16 0x0000046d 0x0000046d   9    9         ascii   \a>v2\rD:\a)
+ 17 0x00000488 0x00000488   4    4         ascii   /\b!t
+ 18 0x000004c1 0x000004c1   4    4         ascii   2\a)x
+ 19 0x0000051b 0x0000051b   5    5         ascii   ?w#\vx
+ 20 0x00000542 0x00000542   4    4         ascii   \a:\a)
+ 21 0x00000554 0x00000554   4    4         ascii   g^#V
+ 22 0x00000559 0x00000559   4    4         ascii   Sk\a#
+ 23 0x0000055f 0x0000055f   4    4         ascii   \v^#V
+ 24 0x0000058f 0x0000058f   4    4         ascii   A:\a)
+ 25 0x000005e4 0x000005e4   4    4         ascii   OC!.
+ 26 0x00000618 0x00000618   5    5         ascii    x2\v)
+ 27 0x00000626 0x00000626   5    5         ascii   ?w#\vx
+ 28 0x000006a2 0x000006a2   5    5         ascii   ^#V#z
+ 29 0x000006fd 0x000006fd   4    5         ascii   \f\n\t\f
+ 30 0x00000705 0x00000705   4    5         ascii   \f)\t\f
+ 31 0x00000733 0x00000733   4    4         ascii    :\v)
+ 32 0x00000748 0x00000748   4    4         ascii   )))T
+ 33 0x00000787 0x00000787   4    4         utf8    \t!+\n
+ 34 0x0000079f 0x0000079f   4    4         ascii   \v!B\n
+ 35 0x000007a8 0x000007a8   4    4         ascii   !5+"
+ 36 0x000008ea 0x000008ea   6    7         ascii   W/!\r\v>
+ 37 0x000008f9 0x000008f9   4    4         ascii   N#F#
+ 38 0x00000937 0x00000937   7    7         ascii   O:-)!*)
+ 39 0x00000940 0x00000940   9    9         ascii   \v8s:*)!-)
+ 40 0x0000094b 0x0000094b   6    7         ascii   \v8h!*)
+ 41 0x000009ec 0x000009ec   4    4         ascii   ~#F#
+ 42 0x000009f1 0x000009f1   5    5         ascii   o`~#F
+ 43 0x00000ad6 0x00000ad6   4    4         ascii   O:6\f
+ 44 0x00000adb 0x00000adb   4    4         ascii   O:N\f
+ 45 0x00000aed 0x00000aed   4    4         ascii   :\b\f=
+ 46 0x00000af7 0x00000af7   6    7         ascii   2\b\f>?2
+ 47 0x00000b2e 0x00000b2e   8    8         utf8    (\t2\a\fO>\a
+ 48 0x00000b75 0x00000b75   7    7         utf8    #:\t\fO>\v
+ 49 0x00000b7f 0x00000b7f   6    6         utf8    :\n\fO>\f
+ 50 0x00000b88 0x00000b88   6    6         utf8    :\v\fO>\r
+ 51 0x00000ba2 0x00000ba2   8    9         ascii   ](\v:\f\fO>
+ 52 0x00000be7 0x00000be7   5    6         ascii   #~#fo
+ 53 0x00000bf1 0x00000bf1   5    5         ascii   #N#F#
+ 54 0x00000c1a 0x00000c1a   6    6         ascii   p\tN#~#
+ 55 0x00000c24 0x00000c24   7    7         ascii   y(\r~2\f\f
+ 56 0x00000c53 0x00000c53   4    5         ascii   ^#Vy
+ 57 0x00000ccd 0x00000ccd   4    4         ascii   w\b#~
+ 58 0x00000d3c 0x00000d3c  15   15         ascii   2\v\f#~2\t\f#~2\n\f#~
+ 59 0x00000d5e 0x00000d5e   4    4         ascii   w\r#~
+ 60 0x00000d8c 0x00000d8c   4    5         ascii   C(\f>
+ 61 0x00000d91 0x00000d91   4    5         ascii   26\f>
+ 62 0x00000d9b 0x00000d9b   4    5         ascii   C@\f>
+ 63 0x00000da0 0x00000da0   4    5         ascii   2N\f>
+ 64 0x00000dea 0x00000dea   7    8         ascii   \f26\f2N\f
+ 65 0x00000df2 0x00000df2   4    6         utf8    ?>\aþ blocks=Basic Latin,Latin-1 Supplement
+ 66 0x00000e88 0x00000e88  13   14         ascii   Y ` Y ` Y\b`\bY
+ 67 0x00000eb4 0x00000eb4   5    6         ascii   b@e g
+ 68 0x00000ebc 0x00000ebc   7    8         ascii   d ` e b
+ 69 0x00000ec4 0x00000ec4   9   10         ascii   d\be\bd ` e
+ 70 0x00000ed4 0x00000ed4   5    6         ascii   p g e
+ 71 0x00001007 0x00001007   5    6         ascii   r\ew\eK
+ 72 0x00001062 0x00001062   5    5         ascii   \e>\el\e
+ 73 0x000010a9 0x000010a9   8    9         ascii   )))))]T)
+ 74 0x000010b2 0x000010b2   9   10         ibm037  g¬gce?ðnÅ
+ 75 0x000010cb 0x000010cb  10   11         ascii   ##T]#N#F#~
+ 76 0x000010dd 0x000010dd   5    5         ascii   0\b#~+
+ 77 0x000010f5 0x000010f5   5    6         ascii   *,(\t)
+ 78 0x000010ff 0x000010ff   9   10         ascii   #"a)&%'0b
+ 79 0x0000110d 0x0000110d  13   14         ascii   t\a#"!)&%$0765
+ 80 0x00001145 0x00001145   4    5         ibm037  cdbØ
+ 81 0x00001151 0x00001151   5    6         ascii   (\tkil
+ 82 0x0000115b 0x0000115b  13   14         ascii   +\nX(QSWUTPR+\n
+ 83 0x00001169 0x00001169  11   12         ascii   +xz~|{wy(\t]
+ 84 0x00001228 0x00001228   7    8         ibm037  567>_7_
+ 85 0x000012ae 0x000012ae   7    8         ibm037  367>_7_
+ 86 0x0000144e 0x0000144e   4    4         ascii   g^#V
+ 87 0x0000145c 0x0000145c   5    5         ascii   oy\a\a\a
+ 88 0x0000146a 0x0000146a   5    5         ascii   gx\a\a\a
+ 89 0x00001499 0x00001499   4    4         ascii   ^#V#
+ 90 0x00001563 0x00001563  21   22         ascii   111\bvu()+0\n\t\buv+0()\t\n
+ 91 0x0000157f 0x0000157f   8    9         ascii   OY()+0\n\t
+ 92 0x00001588 0x00001588   8    8         ascii   YO+0()\t\n
+ 93 0x00001593 0x00001593   6    6         ascii   ()+0\n\t
+ 94 0x0000159c 0x0000159c  24   24         utf8    +0()\t\n1ED()+0\n\t1DE+0()\t\n
+ 95 0x000015b4 0x000015b4  19   20         ibm037  LæMP[QIR^LMæQIP[^RÄ
+ 96 0x0000162e 0x0000162e  11   11         ibm037  Qnmx}ILoP[æ
+ 97 0x00001639 0x00001639   7    7         ascii   #"!&%$_
+ 98 0x00001659 0x00001659  18   18         ascii   (\tnorqp+\n+\nZ[^]\(\t
+ 99 0x0000166b 0x0000166b  33   33         ibm037  DCB{A×º¯¨´kj°þ±ýº«»ðiæ\r\f\vÅçÎ\bÍÃÇÁ
+100 0x0000168c 0x0000168c  11   12         ascii   ;dAGu\bv@8 B
+101 0x00001698 0x00001698   8    8         ibm037  ¡¿¿¡zyyz
+102 0x000016a0 0x000016a0   7    8         ascii   ?>=<:9S
+103 0x000016f7 0x000016f7  24   25         ibm037  ØbG56669/ØÂØÄØÀ5669ÁØÃ52
+104 0x0000175b 0x0000175b   8    9         ibm037  444555Ö`
+105 0x0000187f 0x0000187f   4    4         ascii   mmmm
+106 0x0000197c 0x0000197c   8    8         ascii   +\nIJ(\tLK
+107 0x00001a4c 0x00001a4c   4    5         ascii   >,2`
+108 0x00001b9b 0x00001b9b   4    5         ascii   >-2`
+109 0x00001bf6 0x00001bf6   4    4         ascii   ^#V#
+110 0x00001c9d 0x00001c9d   9   10         ascii   \a\b*(&)789
+111 0x00001cb0 0x00001cb0   6    7         ascii   $#%+,-
+112 0x00001d88 0x00001d88   4    4         ascii   (\a\fw
+113 0x00001d8d 0x00001d8d   5    5         ascii   \f26&#
+114 0x00001d98 0x00001d98   4    4         ascii   (\aw\f
+115 0x00001d9d 0x00001d9d   5    5         ascii   \f2@&#
+116 0x00001dac 0x00001dac   7    8         ascii   2N&w\f!y
+117 0x00001db5 0x00001db5   4    5         ascii   (\n!\t
+118 0x00001dc7 0x00001dc7   4    4         ascii   2\t):
+119 0x00001def 0x00001def   4    4         ascii   2 +!
+120 0x00001dfe 0x00001dfe   4    4         ascii   G#Ny
+121 0x00001e46 0x00001e46   4    4         ascii   '^#~
+122 0x00001e50 0x00001e50   6    6         ascii   Sp ^#V
+123 0x00001e57 0x00001e57  10   10         ascii   St ###^#V#
+124 0x00001e64 0x00001e64   5    5         ascii   %^#V#
+125 0x00001ed6 0x00001ed6   4    4         utf8    P->/
+126 0x00001f15 0x00001f15   6    6         ascii   +$$--"
+127 0x00001fc7 0x00001fc7   4    4         ascii   2\t)2
+128 0x00001fea 0x00001fea   4    4         utf8    6">B
+129 0x0000203b 0x0000203b   5    6         ascii   }D!h)
+130 0x00002067 0x00002067   4    4         ascii   2 +:
+131 0x00002076 0x00002076   4    4         ascii   :})O
+132 0x000020a0 0x000020a0   4    4         ascii   :~)O
+133 0x000020ce 0x000020ce   5    5         utf8    >)2mG
+134 0x000020e7 0x000020e7  11   12         ibm037  ggge?ðnÅI@O
+135 0x00002113 0x00002113   4    4         ascii    :\v)
+136 0x0000211f 0x0000211f   4    4         ascii   C2t#
+137 0x00002135 0x00002135   4    4         ascii   )))T
+138 0x00002145 0x00002145  13   14         ascii   "~2x##~2y##~2
+139 0x00002153 0x00002153   4    4         ascii   ##~2
+140 0x00002158 0x00002158   4    4         ascii   ##~#
+141 0x0000218b 0x0000218b   4    5         ascii   ~(\b:
+142 0x00002190 0x00002190   5    5         ascii   )O:\e)
+143 0x0000223f 0x0000223f   4    5         utf8    \r#é$ blocks=Basic Latin,Latin-1 Supplement
+144 0x000022b4 0x000022b4   4    4         ascii   (VWy
+145 0x000022c2 0x000022c2   4    4         ascii   n(\rG
+146 0x0000238b 0x0000238b   4    4         ascii   w\a#~
+147 0x00002390 0x00002390   4    4         ascii   w\b#~
+148 0x000023cb 0x000023cb   4    4         ascii   w\vz<
+149 0x000023f1 0x000023f1   5    5         ascii   ~#fo{
+150 0x00002400 0x00002400   4    4         ascii   s#r+
+151 0x0000246d 0x0000246d   9    9         ibm037  ggå'mgF&O
+152 0x00002541 0x00002541   4    4         ascii   w$~$
+153 0x00002614 0x00002614   4    4         ascii   e'0\v
+154 0x00002686 0x00002686   5    5         ascii   {(\n!@
+155 0x000026e5 0x000026e5   4    4         ascii   SAC(
+156 0x00002716 0x00002716   5    6         ascii   ARMES
+157 0x0000277d 0x0000277d   4    5         ascii   (2(2
+158 0x00002791 0x00002791   4    5         ascii   2222
+159 0x000027a5 0x000027a5   4    5         ascii   2222
+160 0x000027b9 0x000027b9   4    5         ascii   2222
+161 0x000027cd 0x000027cd   4    5         ascii   2222
+162 0x00002bc0 0x00002bc0   4    4         ascii   #>k*
+163 0x00002bc5 0x00002bc5   4    4         ascii   .++w
+164 0x00002bd4 0x00002bd4   5    5         ascii   .w>Q*
+165 0x00002c43 0x00002c43   9    9         ascii   Sj.!,.w##
+166 0x00002c5c 0x00002c5c   5    5         ascii   0\b!6.
+167 0x00002c89 0x00002c89   6    7         ibm037  1J÷IVN
+168 0x00002cd5 0x00002cd5   5    6         ascii   .w++>
+169 0x00002d4f 0x00002d4f   4    4         ascii   W/!f
+170 0x00002db0 0x00002db0   4    4         ascii   "N+&
+171 0x00002dc0 0x00002dc0   8    8         utf8    >?2\a\fO>\a
+172 0x00002dcc 0x00002dcc   4    4         ascii   P->O
+173 0x00002e43 0x00002e43   4    4         ascii   <:\r)
+174 0x00002e5b 0x00002e5b   4    4         ascii   ^#V#
+175 0x00002e8e 0x00002e8e   4    4         ascii   !D)"
+176 0x00002f0e 0x00002f0e   6    6         ascii   !f1"*1
+177 0x00002f15 0x00002f15   4    5         ascii   !41!
+178 0x00002f49 0x00002f49   9    9         ascii   =)#5+ Y+#
+179 0x00002f86 0x00002f86   5    5         ascii   n1!k1
+180 0x00002f8d 0x00002f8d   4    5         ascii   1!h)
+181 0x00002fec 0x00002fec   8    8         utf8    >?2\a\fO>\a
+182 0x0000300b 0x0000300b   4    4         utf8    P->B
+183 0x0000301d 0x0000301d   5    5         utf8    .  >$
+184 0x00003044 0x00003044   5    5         ascii   T2w![
+185 0x0000306c 0x0000306c   4    4         utf8    P->B
+186 0x00003100 0x00003100   5    5         ascii   %%%= 
+187 0x00003137 0x00003137   9   10         ascii   g.S"D4!:4
+188 0x0000314b 0x0000314b  11   12         ascii   {3!N1"D4!:4
+189 0x000031b9 0x000031b9   4    5         ascii   ~+G7
+190 0x0000320d 0x0000320d   4    5         ascii   `i+#
+191 0x0000321d 0x0000321d   4    4         ascii   F+N+
+192 0x0000323a 0x0000323a  13   13         ascii   ABADIA64.BIN.
+193 0x00003259 0x00003259   4    4         ascii   *T4:
+194 0x0000325e 0x0000325e   5    5         ascii   "2J5:
+195 0x00003264 0x00003264   4    4         ascii   "2N5
+196 0x00003278 0x00003278   4    5         ascii   Y \bz
+197 0x00003287 0x00003287   4    4         ascii   I50p
+198 0x000032c6 0x000032c6   4    5         ascii   @5K&
+199 0x000032cb 0x000032cb   6    7         ascii   )))]T)
+200 0x000032eb 0x000032eb   4    5         ascii   T]w#
+201 0x00003313 0x00003313   5    5         ascii   q#\r= 
+202 0x00003320 0x00003320   5    5         ibm037  PRdR\b
+203 0x0000332d 0x0000332d   4    5         ascii   \b>\r2
+204 0x00003334 0x00003334   5    5         ibm037  IRmR\b
+205 0x00003341 0x00003341   4    5         ascii   \b>\f2
+206 0x000033e1 0x000033e1   4    4         ascii   ~#N+
+207 0x000033eb 0x000033eb   5    6         ascii   Q \a#6
+208 0x00003400 0x00003400   5    6         ascii   #####
+209 0x0000341f 0x0000341f   6    7         ibm037  ïgggg¥
+210 0x00003475 0x00003475   4    4         ibm037  gggg
+211 0x000034a4 0x000034a4   8    8         ibm037  VNE\b5ò°\f
+212 0x000034ae 0x000034ae   5    5         ascii   (=([*
+213 0x000034de 0x000034de   4    4         ascii   T]\e\e
+214 0x00003516 0x00003516   4    4         ascii   (>  
+215 0x00003563 0x00003563   4    4         utf8    (!G4
+216 0x00003578 0x00003578   5    5         ascii   |\a\a\ag
+217 0x000035f9 0x000035f9   4    5         ascii   HB/7
+218 0x000035fe 0x000035fe   5    5         ascii   78O:4
+219 0x0000361f 0x0000361f   7    7         ibm037  hdBuì v
+220 0x0000362e 0x0000362e   5    6         ascii   haB:4
+221 0x00003638 0x00003638   4    4         ascii   HB25
+222 0x00003650 0x00003650   4    4         ascii   KB65
+223 0x00003662 0x00003662   5    5         ascii   NB49B
+224 0x00003689 0x00003689  19   19         ascii   7684858N8L8M8`8^8_8
+225 0x000036a7 0x000036a7   5    5         ascii   7O+T+
+226 0x000036dd 0x000036dd   5    5         ascii   7P)N)
+227 0x00003702 0x00003702   4    4         ascii   9"\r9
+228 0x00003718 0x00003718   4    4         ascii   g^#V
+229 0x000037f3 0x000037f3   4    4         ascii   :h52
+230 0x00003805 0x00003805   4    5         ascii   9>?8
+231 0x0000380b 0x0000380b   5    6         ascii   2$:!=
+232 0x00003862 0x00003862   8    8         ascii   A##^#V#z
+233 0x00003887 0x00003887   4    5         ascii   \b!x:
+234 0x0000388d 0x0000388d   4    5         ascii   !}:>
+235 0x000038fd 0x000038fd   4    5         ascii   *;$$
+236 0x0000391c 0x0000391c   4    5         ascii   *;%%
+237 0x00003929 0x00003929   6    6         ibm037  IVE5òÌ
+238 0x00003949 0x00003949   4    4         ascii   7og"
+239 0x00003951 0x00003951   4    4         utf8    7!D)
+240 0x00003980 0x00003980   6    6         ascii   2@):\)
+241 0x000039e1 0x000039e1   4    4         ascii   s#r#
+242 0x00003a85 0x00003a85   4    5         ascii   ^#V#
+243 0x00003a8f 0x00003a8f   5    5         ascii   0\f>22
+244 0x00003b17 0x00003b17   5    5         ascii   <!0=:
+245 0x00003b2a 0x00003b2a   5    6         ascii   189A@
+246 0x00003b3e 0x00003b3e   5    5         ascii   7O:D)
+247 0x00003b94 0x00003b94   5    5         ascii   2@)O>
+248 0x00003bda 0x00003bda  12   12         ascii   > !00\t2a>"b>
+249 0x00003bee 0x00003bee   4    4         ascii   :@)O
+250 0x00003bf3 0x00003bf3   5    5         ascii   LG:G)
+251 0x00003c45 0x00003c45  17   17         ascii   DKHAS RESUELTO EL
+252 0x00003c5e 0x00003c5e  17   17         ascii   DK 00  POR CIENTO
+253 0x00003c70 0x00003c70   4    4         ascii   !\f@"
+254 0x00003c77 0x00003c77  21   21         ascii   DKDE LA INVESTIGACION
+255 0x00003c92 0x00003c92   4    4         ascii   (:a>
+256 0x00003c9b 0x00003c9b  28   28         ascii   DKPULSA ESPACIO PARA EMPEZAR
+257 0x00003cb9 0x00003cb9   4    4         utf8    P->/
+258 0x00003d33 0x00003d33   4    4         ascii   \v0\e:
+259 0x00003e1c 0x00003e1c   5    5         ascii   +V+^{
+260 0x00003ed3 0x00003ed3   6    6         ibm037  ÚANEIA
+261 0x00003ef4 0x00003ef4   4    5         ascii    :>\a
+262 0x00003faa 0x00003faa   4    4         ascii   A"jC
+263 0x00003fb3 0x00003fb3   4    4         ascii   A"jC
+264 0x00003fe0 0x00003fe0   6    6         ascii   )q#p#:
+265 0x00003ff8 0x00003ff8   4    4         ascii   #s#r
+266 0x00004121 0x00004121   5    5         ascii   V#^#F
+267 0x00004137 0x00004137   4    4         utf8    O!u?
+268 0x0000413e 0x0000413e   5    5         ascii   F!y?y
+269 0x000041b4 0x000041b4   5    5         ascii   +V+^{
+270 0x00004219 0x00004219  12   13         ibm037  ÚANEI@gggg§¬
+271 0x0000427e 0x0000427e   4    4         ascii   ssD!
+272 0x00004284 0x00004284   4    5         ascii   "qD!
+273 0x00004314 0x00004314   6    6         ascii   S()"&)
+274 0x00004328 0x00004328   4    4         ascii   H*&)
+275 0x00004342 0x00004342   5    6         ascii   ))]T)
+276 0x00004350 0x00004350   4    4         ascii   +*()
+277 0x0000435f 0x0000435f   5    5         ascii   H*qD"
+278 0x0000436f 0x0000436f   4    5         ascii   \t"qD
+279 0x00004394 0x00004394   4    5         ascii   suD!
+280 0x000043c8 0x000043c8   8    8         ascii   :&)o:()_
+281 0x000043de 0x000043de   6    7         ascii   F|2|F2
+282 0x000043e9 0x000043e9   9    9         ascii   F:')o:))_
+283 0x0000441a 0x0000441a   4    4         ascii   F>#2
+284 0x0000442a 0x0000442a   5    5         ascii   \v~ =}
+285 0x0000443c 0x0000443c   5    5         ascii   ~\v!1D
+286 0x00004446 0x00004446   6    6         utf8    g~#fo|
+287 0x00004450 0x00004450   4    4         ascii   w((>
+288 0x00004457 0x00004457   4    4         ascii   F>+2
+289 0x0000445c 0x0000445c   4    4         ascii   F:|F
+290 0x00004465 0x00004465   4    5         ascii   =2|F
+291 0x00004486 0x00004486   6    6         ascii   :()2\vG
+292 0x000044d8 0x000044d8   5    5         ascii    0!1D
+293 0x000044e2 0x000044e2   4    4         ascii   g~#f
+294 0x000044ef 0x000044ef   4    4         ascii   F>+2
+295 0x0000456d 0x0000456d   4    4         ascii   ))8\f
+296 0x00004642 0x00004642   6    6         ascii   @8\a2mH
+297 0x0000464b 0x0000464b   7    7         ascii   Oy2hHxO
+298 0x0000465a 0x0000465a   5    5         ascii   Oy2cH
+299 0x00004676 0x00004676   6    6         ascii   \bg0\t>@
+300 0x0000468c 0x0000468c   4    4         ascii   O:()
+301 0x0000469c 0x0000469c   4    4         ascii   2&){
+302 0x000046ad 0x000046ad   4    4         ascii   O:()
+303 0x000046b9 0x000046b9   6    6         ascii   2():')
+304 0x000046c2 0x000046c2   4    4         ascii   O:))
+305 0x000046d2 0x000046d2   4    4         ascii   2')z
+306 0x000046e2 0x000046e2   4    4         ascii   O:))
+307 0x00004725 0x00004725   7    8         ascii   *rI"uI\f
+308 0x0000474a 0x0000474a   9    9         ascii   2,J2HJ:()
+309 0x00004755 0x00004755   6    6         ascii   2(J2DJ
+310 0x0000475b 0x0000475b   7    8         ibm037  EùVRNR 
+311 0x00004766 0x00004766   4    4         ascii   I"}I
+312 0x0000479b 0x0000479b   4    4         ascii   I"}I
+313 0x000047b0 0x000047b0  11   11         ibm037  òVñARJRò\eñù
+314 0x000047cd 0x000047cd   4    5         ascii   *()&
+315 0x000047e7 0x000047e7   8    8         ascii   oM)))))>
+316 0x00004818 0x00004818   5    6         ascii   oN$F%
+317 0x00004832 0x00004832   5    6         ibm037  ÷IVR÷
+318 0x00004864 0x00004864  14   14         ascii   2(J2DJ>\a2,J2HJ
+319 0x000048c6 0x000048c6   9   10         ibm037  EINRòVñJI
+320 0x00004912 0x00004912  49   49         ascii    NOCHE  PRIMA TERCIA  SEXTA  NONA  V>PERASCOM-./>
+321 0x000049cb 0x000049cb   5    5         ascii   DK   
+322 0x000049d5 0x000049d5   5    5         ascii   DKS:N
+323 0x00004a06 0x00004a06   5    5         ascii   M:G)O
+324 0x00004a0f 0x00004a0f   5    5         ascii   K:D)O
+325 0x00004a18 0x00004a18   6    6         ascii   K:@)O:
+326 0x00004a27 0x00004a27   4    4         ascii   0(\by
+327 0x00004a35 0x00004a35   5    6         ascii   0M!Y+
+328 0x00004a85 0x00004a85   4    4         ascii   !Y+)
+329 0x00004ab0 0x00004ab0   4    4         ascii   #^#V
+330 0x00004ab5 0x00004ab5   5    5         ascii   ^#V#~
+331 0x00004b28 0x00004b28   7    7         ascii   FL:@)O>
+332 0x00004b37 0x00004b37   4    4         ascii   !l*!
+333 0x00004b5a 0x00004b5a   4    4         ascii   X5\r 
+334 0x00004b9c 0x00004b9c   4    4         ibm037  ggg|
+335 0x00004ba7 0x00004ba7   4    4         ascii   w:@)
+336 0x00004bb9 0x00004bb9   5    5         ascii   O!*)>
+337 0x00004bda 0x00004bda   4    4         ascii   y2JN
+338 0x00004bf4 0x00004bf4   4    4         ascii   N:\v)
+339 0x00004c2c 0x00004c2c   6    6         ascii    \nO:\v)
+340 0x00004c44 0x00004c44   5    6         ascii   ^#V#~
+341 0x00004c7e 0x00004c7e   7    8         ascii   !Y+y=(\f
+342 0x00004df9 0x00004df9   6    6         ascii   \a> 0\b*
+343 0x00004e00 0x00004e00   4    4         ascii   (~#"
+344 0x00004e17 0x00004e17   4    4         ascii   T]\e\e
+345 0x00004e26 0x00004e26   4    4         ascii   M6:O
+346 0x00004e84 0x00004e84   4    4         ascii   = \r*
+347 0x00004e99 0x00004e99   4    5         ascii   \a /!
+348 0x00004ecd 0x00004ecd   4    4         ascii   (>\t2
+349 0x00004eeb 0x00004eeb   5    5         ascii    \b>\v2
+350 0x00004f0b 0x00004f0b   8    8         ibm037  IEVNò'&ò
+351 0x00004f13 0x00004f13   4    4         ascii   <=y2
+352 0x00004f1a 0x00004f1a   4    4         ascii   j=y2
+353 0x00004f5d 0x00004f5d   4    4         ascii   dQ>\a
+354 0x00004f99 0x00004f99   5    5         ascii   2\r)=O
+355 0x00004faf 0x00004faf  56   56         utf8    8AAA5EAAAIITTAAQAATTAAAAAAAAAAAIA99TTAQTTATTQA99AA9II55Q
+356 0x0000500e 0x0000500e   4    5         ascii   \v=* 
+357 0x00005021 0x00005021   4    5         ascii   <&* 
+358 0x00005051 0x00005051   7    8         ascii   @ *@ = 
+359 0x00005073 0x00005073   4    5         ascii   `<& 
+360 0x00005085 0x00005085   7    8         ascii   @ *@ = 
+361 0x000050d8 0x000050d8   4    4         utf8    =* \a
+362 0x000051af 0x000051af   4    4         utf8    \v= \n
+363 0x000051bf 0x000051bf   4    4         utf8    \a= \e
+364 0x000051ce 0x000051ce   5    5         utf8    #=* \n
+365 0x00005217 0x00005217   4    4         ascii   8< \n
+366 0x00005229 0x00005229   4    5         ascii   @@* 
+367 0x000053bb 0x000053bb   6    6         utf8    @@=& \n
+368 0x000053e3 0x000053e3   6    7         ibm037  Pr IPk
+369 0x00005418 0x00005418   6    6         ascii   @@*@@=
+370 0x0000541f 0x0000541f   5    5         utf8    \r>& W
+371 0x00005446 0x00005446   5    6         utf8    |K5è9 blocks=Basic Latin,Latin-1 Supplement
+372 0x00005451 0x00005451   4    4         utf8    \b* &
+373 0x000054a4 0x000054a4   4    4         utf8    =& \n
+374 0x000054d0 0x000054d0   5    5         utf8    \v=* \a
+375 0x0000555d 0x0000555d   4    4         utf8    \r= 1
+376 0x00005563 0x00005563   4    5         ascii   @@* 
+377 0x000055df 0x000055df   4    4         ascii   <& \r
+378 0x000055f3 0x000055f3   4    4         ascii   s= \f
+379 0x0000560c 0x0000560c   4    4         utf8    =* \a
+380 0x00005673 0x00005673   4    4         utf8    <& 7
+381 0x0000578b 0x0000578b   4    6         utf8    ף\aע\f blocks=Hebrew,Basic Latin
+382 0x0000579a 0x0000579a   4    4         utf8    =* \f
+383 0x000057f1 0x000057f1   5    5         utf8    . \f>.
+384 0x00005810 0x00005810   4    5         ascii   @>= 
+385 0x00005826 0x00005826   5    5         utf8    @>= \n
+386 0x0000584a 0x0000584a   8    8         ibm037  PqtIIõh¡
+387 0x00005862 0x00005862   4    4         ascii   ]:uZ
+388 0x00005898 0x00005898   4    6         utf8    ͈:ͭ/ blocks=Combining Diacritical Marks,Basic Latin
+389 0x000058d9 0x000058d9   4    5         ascii   \b*& 
+390 0x000058e2 0x000058e2   4    6         utf8    ͯ:́\f blocks=Combining Diacritical Marks,Basic Latin
+391 0x0000592a 0x0000592a   4    5         ascii   =*& 
+392 0x00005938 0x00005938   4    4         ascii   >& \a
+393 0x00005aa0 0x00005aa0   4    4         utf8    \a= '
+394 0x00005aa6 0x00005aa6   4    5         ascii   @>= 
+395 0x00005abb 0x00005abb   4    5         ibm037  IPrr
+396 0x00005acd 0x00005acd   4    4         utf8    \b= 4
+397 0x00005ad3 0x00005ad3   4    5         ascii   @>= 
+398 0x00005adb 0x00005adb   4    5         ibm037  IPrr
+399 0x00005af1 0x00005af1   4    4         ascii   2= \n
+400 0x00005b0d 0x00005b0d   5    5         ascii   @>= \b
+401 0x00005b27 0x00005b27   4    4         utf8    \n= \t
+402 0x00005b51 0x00005b51   4    4         utf8    \f=  
+403 0x00005b69 0x00005b69   7    8         ascii   \b*\b=&* 
+404 0x00005b80 0x00005b80   6    6         ascii   @>=* \a
+405 0x00005ca6 0x00005ca6   4    4         utf8    \b=  
+406 0x00005cd0 0x00005cd0   4    4         utf8    >* !
+407 0x00005dd7 0x00005dd7   5    6         utf8    qK\bè9 blocks=Basic Latin,Latin-1 Supplement
+408 0x00005dee 0x00005dee   4    4         ibm037  Ptjp
+409 0x00005df7 0x00005df7   5    5         ibm037  IPtpm
+410 0x00005e11 0x00005e11   7    7         ibm037  IPtpIò)
+411 0x00005e18 0x00005e18   7    7         ascii   :'`-`4`
+412 0x00005e41 0x00005e41  12   13         ascii   ]:P`b`b`p`p`
+413 0x00005e6f 0x00005e6f   4    5         ibm037  IPtp
+414 0x00005e8a 0x00005e8a   4    4         utf8    2> \f
+415 0x00005ec8 0x00005ec8   4    4         utf8    =& \r
+416 0x00005ee7 0x00005ee7   4    5         ibm037  IPrr
+417 0x00005f0e 0x00005f0e   5    5         ascii   (H0*c
+418 0x00005f58 0x00005f58   4    5         ascii   \b\t,Z
+419 0x00005fd9 0x00005fd9   5    5         ascii   Z\v/]K
+420 0x0000603b 0x0000603b   4    4         ascii   \vln\b
+421 0x00006088 0x00006088   4    5         ascii   [\an.
+422 0x00006094 0x00006094   4    5         ascii   M~[2
+423 0x000060b4 0x000060b4   4    5         ascii   Tsl4
+424 0x000060f9 0x000060f9   5    6         ascii   '6X1+
+425 0x0000610f 0x0000610f   4    5         ascii   \n1rs
+426 0x0000611e 0x0000611e   4    4         ascii   -\fM*
+427 0x00006193 0x00006193   7    8         ascii   L.ROa33
+428 0x0000619b 0x0000619b   4    5         ascii   c3.\n
+429 0x000061b6 0x000061b6   6    6         ascii   I+i4/\b
+430 0x000061d0 0x000061d0   8    9         ascii   \b/\t2\f/k:
+431 0x0000621e 0x0000621e   4    5         ascii   \f_4t
+432 0x00006265 0x00006265   4    4         ascii   N1\na
+433 0x000062e1 0x000062e1   7    7         ascii   9\b+5`oU
+434 0x000062ed 0x000062ed   8    9         ascii   *NPjLZ\f/
+435 0x000062f6 0x000062f6   4    4         ascii   ,VIP
+436 0x0000630f 0x0000630f   5    6         ascii   Ucj^(
+437 0x00006315 0x00006315   7    8         ascii   P\e(\aU_(
+438 0x00006347 0x00006347   5    6         ascii   \v-J\ba
+439 0x00006352 0x00006352  10   10         ascii   (qSw(IpX(s
+440 0x00006385 0x00006385   8    8         ascii   \r1K\bP(Ja
+441 0x000063dc 0x000063dc   4    4         ascii   />I*
+442 0x0000640c 0x0000640c   8    9         ascii   T0b0Rq)]
+443 0x00006443 0x00006443   6    6         ascii   pV6.\f+
+444 0x00006463 0x00006463   6    7         ascii   \b+6/-,
+445 0x00006478 0x00006478   4    5         ascii   \bq*X
+446 0x00006485 0x00006485   5    6         ascii   G[mn9
+447 0x000064dc 0x000064dc   5    5         ascii   (1V,(
+448 0x000064ed 0x000064ed   4    4         ascii   sw/4
+449 0x0000650c 0x0000650c   5    6         ascii   u\f\r7s
+450 0x00006537 0x00006537   5    5         ascii   R\vqQ\f
+451 0x0000654b 0x0000654b   6    6         ascii   /\f+o\n,
+452 0x0000656e 0x0000656e   5    6         ascii   flk}Q
+453 0x00006593 0x00006593   5    6         ascii   6\n\tW;
+454 0x000065a1 0x000065a1   4    5         ascii   h**S
+455 0x000065a6 0x000065a6   5    6         ascii   5\fK7/
+456 0x000065d1 0x000065d1   5    6         ascii   Z\nTcI
+457 0x0000660f 0x0000660f   4    5         ascii   SbmM
+458 0x00006618 0x00006618   4    5         ascii   k\bK~
+459 0x00006644 0x00006644   4    5         ascii   u]cQ
+460 0x000066a2 0x000066a2   6    6         ascii   \fR\r/\v.
+461 0x000066aa 0x000066aa   6    7         ascii   \f--f.)
+462 0x000066c3 0x000066c3   4    4         ascii   \bF(k
+463 0x000066d0 0x000066d0   4    4         ascii   '0bO
+464 0x00006751 0x00006751   7    8         ascii   s3\\bcM,
+465 0x00006759 0x00006759   4    4         ascii   \bP\v\a
+466 0x000067cc 0x000067cc   4    5         ascii   P\n04
+467 0x00006827 0x00006827   4    5         ascii   P]\ah
+468 0x00006862 0x00006862   4    5         ascii   \nsKy
+469 0x0000687f 0x0000687f   4    5         ascii   Yqu/
+470 0x000068e6 0x000068e6   6    6         ascii   |oK`S*
+471 0x0000692e 0x0000692e   4    4         ascii   2\btM
+472 0x00006946 0x00006946   5    5         ascii   +I2\r\b
+473 0x000069b0 0x000069b0   4    4         ascii   *91P
+474 0x000069dc 0x000069dc   7    8         ascii   y\r\f\b1J;
+475 0x00006a39 0x00006a39   6    7         ascii   bpksxS
+476 0x00006a56 0x00006a56   4    5         ascii   \bqp\e
+477 0x00006a5f 0x00006a5f   4    5         ascii   s5<\n
+478 0x00006a64 0x00006a64   4    5         ascii   4o'\n
+479 0x00006a9f 0x00006a9f   8    9         ascii   \bs,5\b7K7
+480 0x00006ac5 0x00006ac5   6    7         ascii   \v/\nqTW
+481 0x00006ad6 0x00006ad6   4    5         ascii   \n\rk0
+482 0x00006b05 0x00006b05   5    6         ascii   t^73*
+483 0x00006b0b 0x00006b0b   4    4         ascii   +\b*(
+484 0x00006b66 0x00006b66   4    4         ascii   0~jY
+485 0x00006bd9 0x00006bd9   4    5         ascii   ([\v/
+486 0x00006c26 0x00006c26  10   10         ascii   i\r\n\bi\n\r\b\aH
+487 0x00006cc4 0x00006cc4   5    6         ascii   \v\b/\vs
+488 0x00006d16 0x00006d16   4    5         ascii   *bs{
+489 0x00006d73 0x00006d73   4    4         ascii   \nu/L
+490 0x00006ddd 0x00006ddd   4    5         ascii   \feIR
+491 0x00006e63 0x00006e63   4    5         ascii   \r\viR
+492 0x00006e71 0x00006e71   4    5         ascii   0\rU\f
+493 0x00006e93 0x00006e93   4    5         ascii   Y\amp
+494 0x00006eae 0x00006eae   5    5         ascii   \fTk.w
+495 0x00006ed7 0x00006ed7   5    6         ascii   0~~T[
+496 0x00006ef7 0x00006ef7   5    6         ascii   12\t7q
+497 0x00006f10 0x00006f10   7    7         ascii   roZ`jx/
+498 0x00006f1f 0x00006f1f   5    5         ascii   n\vdHN
+499 0x00006f60 0x00006f60   4    5         ascii   \b/\tM
+500 0x00006fa1 0x00006fa1   4    5         ascii   Nw.M
+501 0x00007036 0x00007036   6    7         ascii   ]Q7\n\tP
+502 0x0000703d 0x0000703d   7    8         ascii   \bZ\nwsK8
+503 0x0000706f 0x0000706f   4    4         ascii   />1O
+504 0x000070d9 0x000070d9   4    5         ascii   ?7N\n
+505 0x000070fc 0x000070fc   6    6         ascii   5`19\aH
+506 0x00007161 0x00007161   4    5         ascii   \f]Js
+507 0x000071a4 0x000071a4   4    4         ascii   .821
+508 0x000071b4 0x000071b4   5    6         ascii   5\b/nw
+509 0x000071e7 0x000071e7   6    7         ascii   0Gr_Lp
+510 0x00007206 0x00007206   8    9         ascii   \b]3L\f1pU
+511 0x00007233 0x00007233   5    5         ascii   \tr.\b\a
+512 0x00007247 0x00007247   4    4         ascii   /4Y\b
+513 0x000072b9 0x000072b9   4    4         ascii   v~co
+514 0x000072d8 0x000072d8   4    5         ascii   =L*/
+515 0x000072f7 0x000072f7   8    8         ascii   H,;`+=\tw
+516 0x00007317 0x00007317   4    5         ascii   /X10
+517 0x00007331 0x00007331   6    7         ascii   `T*smt
+518 0x00007347 0x00007347   7    8         ascii   0'3_P,\f
+519 0x000073e2 0x000073e2   5    5         ascii   Q<b/*
+520 0x00007459 0x00007459   4    5         ascii   Q`//
+521 0x00007479 0x00007479   6    7         ascii   -\feJ/\b
+522 0x00007481 0x00007481   4    4         ascii   l~P\n
+523 0x00007495 0x00007495   4    5         ascii   \f0X\r
+524 0x000074ac 0x000074ac   4    4         ascii   *1\b\a
+525 0x000074bf 0x000074bf   7    8         ascii   Y~M*:+i
+526 0x00007520 0x00007520   4    5         ascii   cvN\b
+527 0x00007525 0x00007525   6    7         ascii   N\n[3\r\b
+528 0x0000758d 0x0000758d   6    6         ascii   \b\r\fZ/\t
+529 0x000075e2 0x000075e2   4    4         ascii   \bZ\r\t
+530 0x000075ed 0x000075ed   4    4         ascii   /\n\bT
+531 0x0000760c 0x0000760c   4    5         ascii   -\nX\n
+532 0x00007671 0x00007671   5    6         ascii   KPX/1
+533 0x00007691 0x00007691   4    5         ascii   \bTX\n
+534 0x0000777a 0x0000777a   4    5         ascii   \rxe\t
+535 0x000077b9 0x000077b9   6    7         ascii   N.]-K\n
+536 0x000077d6 0x000077d6   4    5         ascii   7yZ3
+537 0x00007811 0x00007811   4    4         ascii   44~\b
+538 0x000078ad 0x000078ad   5    6         ascii   \nQ[\f\r
+539 0x000078c9 0x000078c9   7    8         ascii   t+\n_3*\n
+540 0x0000790c 0x0000790c   4    5         ascii   r\t7*
+541 0x00007913 0x00007913   6    7         ascii   X\nj-:)
+542 0x0000793a 0x0000793a   7    8         ascii   2~LnpJ1
+543 0x00007944 0x00007944   4    5         ascii   \nQYp
+544 0x00007949 0x00007949   4    5         ascii   [IU2
+545 0x00007969 0x00007969   6    7         ascii   q\r\bcMk
+546 0x00007971 0x00007971   4    4         ascii   H*in
+547 0x000079a2 0x000079a2   4    4         ascii   J|\e\v
+548 0x000079a8 0x000079a8   6    6         ascii   p%%ET 
+549 0x000079ce 0x000079ce   9   10         ascii   - 6&\t-G0\b
+550 0x000079dc 0x000079dc   4    5         ascii   &-00
+551 0x000079e1 0x000079e1   4    4         ascii   A%"^
+552 0x000079e6 0x000079e6   4    5         ascii   -r E
+553 0x00007a05 0x00007a05   4    5         ascii   \v-`P
+554 0x00007a0b 0x00007a0b   5    5         ascii   -R2m\r
+555 0x00007a16 0x00007a16   4    4         ascii   p^\v)
+556 0x00007a70 0x00007a70   8    8         ascii   Qf QCf"1
+557 0x00007a86 0x00007a86   4    4         ascii   1z2\e
+558 0x00007aa3 0x00007aa3   7    7         ascii   "@a"$?2
+559 0x00007aab 0x00007aab   7    8         ascii   I;cRK<2
+560 0x00007ab3 0x00007ab3   7    7         ascii   G%5eE+c
+561 0x00007adc 0x00007adc   4    5         ascii   e9xq
+562 0x00007ae1 0x00007ae1   7    7         ascii   :vS40x1
+563 0x00007b0e 0x00007b0e  10   11         ascii   82qE@fUCFf
+564 0x00007b26 0x00007b26   6    7         ascii   "4QB $
+565 0x00007b2d 0x00007b2d   4    4         ascii   E  s
+566 0x00007b9e 0x00007b9e   4    4         ascii   3'l#
+567 0x00007ba3 0x00007ba3  10   11         ascii   r&7180!b@2
+568 0x00007bb2 0x00007bb2   6    6         ascii    e;0aE
+569 0x00007be1 0x00007be1   8    8         ascii   ebX{%dXi
+570 0x00007c0f 0x00007c0f   5    6         ascii   =Q--<
+571 0x00007c2e 0x00007c2e   4    4         ascii   Y(3-
+572 0x00007c7b 0x00007c7b  10   11         ascii   j1EPbUQVfE
+573 0x00007c9a 0x00007c9a   5    6         ascii   \r\rFn\v
+574 0x00007ca0 0x00007ca0   4    4         ascii   CFzC
+575 0x00007cb2 0x00007cb2  17   18         ascii   "1e\=2eR=2eW62EX<
+576 0x00007cc4 0x00007cc4   9    9         ascii   E`T1ejR'e
+577 0x00007d07 0x00007d07   4    4         ascii   K+,#
+578 0x000081e0 0x000081e0  63   64         ibm037  Ü08830Q}^Ü8813Q}^^Ü8103}^^^Ü1\\30·\·}Ü&Ü·\·\Ü&Ü&\·S·QÜµÜ·\Ë\Ü&Ü
+579 0x00008297 0x00008297  29   29         ibm037  T87Ú9Y005Q005Q00580058009@03T
+580 0x000082c1 0x000082c1   7   16         utf16le 33Ì㏌㌀찀찀 blocks=Basic Latin,Latin-1 Supplement,CJK Compatibility,Hangul Syllables
+581 0x000082da 0x000082da  11   24         utf16le 3ÌÌÌÌ33찀찀㌀㌀ blocks=Basic Latin,Latin-1 Supplement,Hangul Syllables,CJK Compatibility
+582 0x000083d5 0x000083d5  15   16         ibm037  800@6008180Ü000
+583 0x00008400 0x00008400   7    8         ibm037  0007000
+584 0x00008408 0x00008408  25   26         ibm037  10Ü60Ü10030Ù00ÜS003W000¡J
+585 0x0000846d 0x0000846d   7   16         utf16le 3300óヲヿ blocks=Basic Latin,Latin-1 Supplement,Katakana
+586 0x0000848d 0x0000848d   7   16         utf16le 3300óヲヿ blocks=Basic Latin,Latin-1 Supplement,Katakana
+587 0x000084a6 0x000084a6   8    8         ibm037  000{Ü000
+588 0x000084af 0x000084af   8    8         ibm037  000{Ü000
+589 0x000084b8 0x000084b8   8    9         ibm037  000{0000
+590 0x000085db 0x000085db   4    5         ibm037  2833
+591 0x000086dd 0x000086dd  27   28         ibm037  801Î001800W801þÚ0X`99ÆWÎX`h
+592 0x00008758 0x00008758  44   44         ibm037  T@0õTÕ03TT@0TTÕ0TTT@|TTÕGTTT7|TTÜGTT04|TÜ0GT
+593 0x000087b9 0x000087b9  22   22         ibm037  0T@Ü0"@0T@@0"@@T@@@"@@
+594 0x000087cf 0x000087cf   8    8         ascii   /|||>||/
+595 0x00008960 0x00008960  32   33         ibm037  00000000000000000000000000000000
+596 0x00008a35 0x00008a35  11   12         ibm037  030@Ü0Ü8303
+597 0x00008c45 0x00008c45  29   30         ibm037  0038Ü810ÛY2Ü8Ü^ÛQ3\8ÜøÜ83}ÛÚÜ
+598 0x00008e21 0x00008e21  11   24         utf16le 33Ì㏌㌀찀찀찀찀ﬀﬀ blocks=Basic Latin,Latin-1 Supplement,CJK Compatibility,Hangul Syllables,Alphabetic Presentation Forms
+599 0x00008e68 0x00008e68  10   22         utf16le ?3ÌÌÌÌóû쳰첸 blocks=Basic Latin,Latin-1 Supplement,Hangul Syllables
+600 0x00008e80 0x00008e80   4   16         utf32be 3Ï㌏켏
+601 0x00008fe0 0x00008fe0  22   23         ibm037  Ü0Ü8Û0388Ü048Û03Ü8Ü0Û8
+602 0x0000900c 0x0000900c  32   33         ibm037  8Û43Ü8Ü0Û830840Ü830ÛÜ0Ü830Û83Ü8Ü
+603 0x0000914c 0x0000914c   4   16         utf32be 33ÿ㏿
+604 0x000091a0 0x000091a0  32   33         ibm037  00öh003h000ö00030000000000000000
+605 0x000091c9 0x000091c9  24   24         ibm037  000Ü0000000000000000000\r
+606 0x000091f1 0x000091f1   4    5         ascii   \v\r??
+607 0x00009280 0x00009280  23   24         ibm037  0000000000000003000ÿ003
+608 0x000092c0 0x000092c0   8    9         ibm037  90007Ü00
+609 0x0000933c 0x0000933c  37   38         ibm037  00T|001|000±000±000G000G000T00010001±
+610 0x0000939d 0x0000939d   4    5         ascii   3/]3
+611 0x000093a8 0x000093a8   4    4         ascii   ?33U
+612 0x000093c0 0x000093c0  15   15         ibm037  0003000õ003å00ö
+613 0x000093f6 0x000093f6  20   21         ibm037  Õ80®®80®®801800X=01±
+614 0x00009446 0x00009446  27   28         ibm037  ®80®®80®®80®®80®®80®®80®®8Õ
+615 0x0000947a 0x0000947a  17   18         ibm037  ±¤XÕ"=0003000õ003
+616 0x00009596 0x00009596   4    4         ascii   ?ofw
+617 0x00009638 0x00009638   8    8         ibm037  000õ0003
+618 0x00009659 0x00009659  18   18         ibm037  000Ü0000003000õ003
+619 0x0000967c 0x0000967c  31   32         ibm037  õÿ"õ00000000000000000003000ö003
+620 0x000096a1 0x000096a1   7   16         utf16le 33Ì㏌㌀찀찀 blocks=Basic Latin,Latin-1 Supplement,CJK Compatibility,Hangul Syllables
+621 0x000096c0 0x000096c0  16   16         ibm037  000000000000Ü000
+622 0x000096e0 0x000096e0  16   16         ibm037  000000000000Ü0Ü0
+623 0x000096fa 0x000096fa  19   40         utf16le 3ÌÌঌЂঌЂঌЂঌЂঌЂঌЂঌЂऌЂ blocks=Basic Latin,Latin-1 Supplement,Bengali,Cyrillic,Devanagari
+624 0x00009722 0x00009722   9   10         ibm037  03000ö003
+625 0x000097c0 0x000097c0  20   20         ibm037  0000000000000303ÜöÜö
+626 0x00009818 0x00009818  28   28         ibm037  000ö00030000000000000000Ü000
+627 0x00009860 0x00009860  22   22         ibm037  000000000000000303Üö0ö
+628 0x000098bf 0x000098bf  25   26         ibm037  Ú000000000000Ü000"000"Ü00
+629 0x000098ff 0x000098ff   8    9         ibm037  Õ000Õ007
+630 0x00009976 0x00009976  14   15         ibm037  00×Ú00ÿÜ00ÿ800
+631 0x00009989 0x00009989  24   25         ibm037  000Ú000Ú000Ü00080008000G
+632 0x000099e0 0x000099e0  11   12         ibm037  000G001±00T
+633 0x00009a44 0x00009a44  27   27         ibm037  78\½G8\qG8\üG80½G800G81ÚG81
+634 0x00009a78 0x00009a78  19   19         ibm037  0SÏÚ038Ü{000Jø1Újø1
+635 0x00009ad0 0x00009ad0  31   31         ibm037  GöÎ0õhÈ07ö8033800003000ò003õ00ó
+636 0x00009b00 0x00009b00  13   13         ibm037  7180]Õ80hõÜ0ö
+637 0x00009b46 0x00009b46  26   27         ibm037  000ÿ0003000000000000000000
+638 0x00009bcb 0x00009bcb  23   24         ibm037  000Ü00000000000000000õ\t
+639 0x00009bf8 0x00009bf8   8    9         ibm037  000õ0003
+640 0x00009c19 0x00009c19  10   11         ibm037  000Ü000þ\r\v
+641 0x00009c3d 0x00009c3d   6    7         ascii   \r\v\aMF`
+642 0x00009c53 0x00009c53   4    5         ascii   \r&`#
+643 0x00009c58 0x00009c58  14   14         ascii   M 0//-*:\e\eE*hS
+644 0x00009c8b 0x00009c8b   4    4         ascii   !E:%
+645 0x00009c9a 0x00009c9a  11   11         ascii   <0yR@0!cD 3
+646 0x00009cbe 0x00009cbe   4    5         ascii   V*AM
+647 0x00009ce7 0x00009ce7   4    5         ascii   4@VA
+648 0x00009cf7 0x00009cf7  15   16         ascii   EZjS3Zb3E<2cM@h
+649 0x00009d0d 0x00009d0d  15   15         ascii   23UB*8qEJ^3E46s
+650 0x00009d32 0x00009d32   7    7         ascii   M0*1V,S
+651 0x00009d65 0x00009d65   4    4         ascii   e$*5
+652 0x00009d71 0x00009d71   5    6         ascii   e\h7M
+653 0x00009d83 0x00009d83   4    4         ascii   eR 9
+654 0x00009d88 0x00009d88   8    8         ascii   @b\e\reVh1
+655 0x00009d91 0x00009d91   5    6         ascii    0)-%
+656 0x00009da5 0x00009da5  11   12         ascii   E,LWe,T1%.J
+657 0x00009dca 0x00009dca   7    7         ascii   (fWQ2RA
+658 0x00009dd6 0x00009dd6   6    7         ascii   *d1E.d
+659 0x00009de1 0x00009de1   4    4         ascii   q0TQ
+660 0x00009de6 0x00009de6   7    7         ascii   6TqeYlA
+661 0x00009df2 0x00009df2   6    7         ascii   BdTeDf
+662 0x00009e02 0x00009e02   7    8         ascii   sIl!-Hn
+663 0x00009e24 0x00009e24  11   12         ascii   eL"uEN$U-J(
+664 0x00009e30 0x00009e30   4    5         ascii   2TLS
+665 0x00009e4a 0x00009e4a   4    4         ascii   e46Q
+666 0x00009e56 0x00009e56   4    5         ascii   \tM,"
+667 0x00009e60 0x00009e60   7    7         ascii   s+ !e:6
+668 0x00009e6d 0x00009e6d  10   11         ascii   >63EX u2^%
+669 0x00009e78 0x00009e78   7    8         ascii   EF&SeF$
+670 0x00009ed3 0x00009ed3  10   11         ascii   &b1EP-RbT*
+671 0x00009efe 0x00009efe   4    4         ascii   eD@'
+672 0x00009f1f 0x00009f1f   4    4         ascii   #ELl
+673 0x00009f38 0x00009f38   4    4         ascii   1Zn!
+674 0x00009f40 0x00009f40   4    4         ascii   14Pq
+675 0x00009f6e 0x00009f6e   6    7         ascii   "&1e&,
+676 0x00009f7d 0x00009f7d   4    5         ascii   \et&2
+677 0x00009f9e 0x00009f9e  19   20         ascii   !Y"!%V$ieX(7EV.1EX*
+678 0x00009feb 0x00009feb   6    7         ascii   P*3mJF
+679 0x00009ff7 0x00009ff7   4    4         ascii   %0P1
+680 0x0000a062 0x0000a062   4    4         ascii   E841
+681 0x0000a07f 0x0000a07f   7    8         ascii   e&$Qc,$
+682 0x0000a08f 0x0000a08f   4    4         ascii   e$(1
+683 0x0000a098 0x0000a098  11   11         ascii    .1tDH"%V"2
+684 0x0000a344 0x0000a344  13   14         ibm037  9401¤È801ÿÎ00
+685 0x0000a3f0 0x0000a3f0  13   13         ibm037  0DhÍÜ07<È80Xh
+686 0x0000a443 0x0000a443  16   17         ibm037  #003h¨80V<×Ü0õhô
+687 0x0000a496 0x0000a496  16   16         ibm037  510h220h800hÎ3Úh
+688 0x0000a526 0x0000a526  16   17         ibm037  È860h8400h9Ú3Ûö8
+689 0x0000a76d 0x0000a76d  13   14         ibm037  ³84990159Ü219
+690 0x0000a89f 0x0000a89f  19   19         ibm037  1×955ÜT×8550T¤8550X
+691 0x0000a8b3 0x0000a8b3  19   20         ibm037  855ÜG×873@X×8ÿõ@X¤9
+692 0x0000a8cd 0x0000a8cd  35   35         ibm037  30G×9Ù50XÚ1550798550660550181Ù5Ü601
+693 0x0000a971 0x0000a971   9    9         ibm037  Ú78ToÚ781
+694 0x0000ad4f 0x0000ad4f   6    7         ascii   m1    
+695 0x0000ad5c 0x0000ad5c   6    7         ascii   m1    
+696 0x0000ad68 0x0000ad68   6    7         ascii   m1    
+697 0x0000ad73 0x0000ad73   5    6         ascii   m1   
+698 0x0000ad7d 0x0000ad7d   4    5         ascii   m1  
+699 0x0000ad9b 0x0000ad9b   6    7         ascii   gui3  
+700 0x0000ada8 0x0000ada8   6    7         ascii   gui3  
+701 0x0000adb4 0x0000adb4   6    7         ascii   gui3  
+702 0x0000adbf 0x0000adbf   5    6         ascii   gui3 
+703 0x0000adc9 0x0000adc9   4    5         ascii   gui3
+704 0x0000b209 0x0000b209   6    6         ascii   9m`x`,
+705 0x0000b212 0x0000b212   6    7         ascii   ffgffB
+706 0x0000b29a 0x0000b29a   5    6         ascii   \f8bc>
+707 0x0000b2b9 0x0000b2b9   7    8         ibm037  üWFFFö8
+708 0x0000b2ca 0x0000b2ca   4    4         ascii   r`|`
+709 0x0000b2f2 0x0000b2f2   4    4         ascii   flxx
+710 0x0000b301 0x0000b301   7    8         ibm037  ÃÚOOFWÃ
+711 0x0000b31a 0x0000b31a   6    7         ascii   ffnx``
+712 0x0000b331 0x0000b331   5    5         ascii   <fb<F
+713 0x0000b341 0x0000b341   7    8         ibm037  WÃFFFF@
+714 0x0000b380 0x0000b380   5    5         ascii   SECRE
+715 0x0000b388 0x0000b388   4    4         ascii   FINI
+716 0x0000b38d 0x0000b38d   6    6         ascii   AFRICA
+717 0x0000b394 0x0000b394   4    4         ascii   MANU
+718 0x0000b399 0x0000b399   4    4         ascii   SUPR
+719 0x0000b3a1 0x0000b3a1   5    5         ascii   IDOLU
+720 0x0000b3b0 0x0000b3b0   5    5         ascii   SEPTI
+721 0x0000b3b8 0x0000b3b8   6    6         ascii   QUATUO
+722 0x0000b3c3 0x0000b3c3   4    4         ascii   VENI
+723 0x0000b3cd 0x0000b3cd   5    5         ascii   ABADI
+724 0x0000b3d3 0x0000b3d3   6    6         ascii   HERMAN
+725 0x0000b3dc 0x0000b3dc   4    4         ascii   RUEG
+726 0x0000b3ee 0x0000b3ee   4    4         ascii   SUCE
+727 0x0000b3fa 0x0000b3fa   7    7         ascii   TERRIBL
+728 0x0000b40b 0x0000b40b   4    4         ascii   MONJ
+729 0x0000b414 0x0000b414   5    5         ascii   CRIME
+730 0x0000b41c 0x0000b41c   6    6         ascii   ENCONT
+731 0x0000b42a 0x0000b42a   4    4         ascii   LLEG
+732 0x0000b430 0x0000b430   7    7         ascii   BERNARD
+733 0x0000b442 0x0000b442   4    4         ascii   MANC
+734 0x0000b449 0x0000b449   5    5         ascii   NOMBR
+735 0x0000b452 0x0000b452   5    5         ascii   RESPE
+736 0x0000b45c 0x0000b45c   4    4         ascii   ORDE
+737 0x0000b469 0x0000b469   6    6         ascii   ASISTI
+738 0x0000b470 0x0000b470   6    6         ascii   OFICIO
+739 0x0000b47a 0x0000b47a   4    4         ascii   NOCH
+740 0x0000b481 0x0000b481   5    5         ascii   VUEST
+741 0x0000b487 0x0000b487   4    4         ascii   CELD
+742 0x0000b48c 0x0000b48c   4    4         ascii   DEJA
+743 0x0000b491 0x0000b491   9    9         ascii   MANUSCRIT
+744 0x0000b49b 0x0000b49b   7    7         ascii   VENANCI
+745 0x0000b4a3 0x0000b4a3   7    7         ascii   ADVERTI
+746 0x0000b4b8 0x0000b4b8   8    8         ascii   GUILLERM
+747 0x0000b4c5 0x0000b4c5   4    4         ascii   TARD
+748 0x0000b4d0 0x0000b4d0   6    6         ascii   ABANDO
+749 0x0000b4d7 0x0000b4d7   7    7         ascii   EDIFICI
+750 0x0000b4e3 0x0000b4e3   6    6         ascii   IGLESI
+751 0x0000b4ea 0x0000b4ea   6    6         ascii   MAESTR
+752 0x0000b4f1 0x0000b4f1   9    9         ascii   REFECTORI
+753 0x0000b500 0x0000b500   5    5         ascii   HABEI
+754 0x0000b509 0x0000b509   6    6         ascii   ORDENE
+755 0x0000b516 0x0000b516   6    6         ascii   SIEMPR
+756 0x0000b51d 0x0000b51d   7    7         ascii   ESCUCHA
+757 0x0000b527 0x0000b527   5    5         ascii   EXTRA
+758 0x0000b52d 0x0000b52d   4    4         ascii   LIBR
+759 0x0000b536 0x0000b536  12   12         ascii   INVESTIGACIO
+760 0x0000b543 0x0000b543   7    7         ascii   DORMIMO
+761 0x0000b54e 0x0000b54e   6    6         ascii   LAMPAR
+762 0x0000b55d 0x0000b55d   5    5         ascii   ASESI
+763 0x0000b563 0x0000b563   4    4         ascii   SABE
+764 0x0000b568 0x0000b568   9    9         ascii   BIBLIOTEC
+765 0x0000b572 0x0000b572   4    4         ascii   LUGA
+766 0x0000b57b 0x0000b57b   8    8         ascii   MALAQUIA
+767 0x0000b586 0x0000b586   9    9         ascii   BERENGARI
+768 0x0000b590 0x0000b590  11   11         ascii   DESAPARECID
+769 0x0000b59c 0x0000b59c   4    4         ascii   HALL
+770 0x0000b5aa 0x0000b5aa   7    7         ascii   SEVERIN
+771 0x0000b5b6 0x0000b5b6   4    4         ascii   SANT
+772 0x0000b5c4 0x0000b5c4   5    5         ascii   MAWAN
+773 0x0000b5cd 0x0000b5cd   4    4         ascii   TENI
+774 0x0000b5d5 0x0000b5d5  10   10         ascii   ESCORPIONE
+775 0x0000b5e0 0x0000b5e0   5    5         ascii   MUERT
+776 0x0000b5ed 0x0000b5ed   4    4         ascii   PASA
+777 0x0000b5f5 0x0000b5f5   4    4         ascii   ESPE
+778 0x0000b5fe 0x0000b5fe   4    4         ascii   TOMA
+779 0x0000b603 0x0000b603   5    5         ascii   PREMI
+780 0x0000b609 0x0000b609   4    4         ascii   CAID
+781 0x0000b60e 0x0000b60e   5    5         ascii   TRAMP
+782 0x0000b614 0x0000b614   8    8         ascii   VENERABL
+783 0x0000b61d 0x0000b61d   4    4         ascii   JORG
+784 0x0000b626 0x0000b626   4    4         ascii   LLEV
+785 0x0000b62b 0x0000b62b   6    6         ascii   GUANTE
+786 0x0000b632 0x0000b632   6    6         ascii   SEPARA
+787 0x0000b639 0x0000b639   5    5         ascii   FOLIO
+788 0x0000b63f 0x0000b63f   6    6         ascii   TENDRI
+789 0x0000b646 0x0000b646   8    8         ascii   HUMEDECE
+790 0x0000b64f 0x0000b64f   4    4         ascii   DEDO
+791 0x0000b654 0x0000b654   5    5         ascii   LENGU
+792 0x0000b65a 0x0000b65a   4    4         ascii   HAST
+793 0x0000b65f 0x0000b65f   6    6         ascii   HUBIER
+794 0x0000b666 0x0000b666   7    7         ascii   RECIBID
+795 0x0000b66e 0x0000b66e   9    9         ascii   SUFICIENT
+796 0x0000b678 0x0000b678   5    5         ascii   VENEN
+797 0x0000b67e 0x0000b67e   4    4         ascii   IEND
+798 0x0000b686 0x0000b686   5    5         ascii   NEGRA
+799 0x0000b68c 0x0000b68c   5    5         ascii   PRONT
+800 0x0000b692 0x0000b692   5    5         ascii   AMANE
+801 0x0000b69f 0x0000b69f   4    4         ascii   JAMA
+802 0x0000b6a4 0x0000b6a4   8    8         ascii   CONSEGUI
+803 0x0000b6ad 0x0000b6ad   4    4         ascii   SALI
+804 0x0000b6b2 0x0000b6b2   5    5         ascii   OCUPA
+805 0x0000b6b8 0x0000b6b8   4    4         ascii   SITI
+806 0x0000b6bd 0x0000b6bd   4    4         ascii   COEN
+807 0x0000b6c2 0x0000b6c2   7    7         ascii   CIPRIAN
+808 0x0000b6ca 0x0000b6ca  10   10         ascii   ARISTOTELE
+809 0x0000b6d5 0x0000b6d5   4    4         ascii   AHOR
+810 0x0000b6da 0x0000b6da  12   12         ascii   COMPRENDEREI
+811 0x0000b6ea 0x0000b6ea   9    9         ascii   PROTEGERL
+812 0x0000b6f8 0x0000b6f8   6    6         ascii   PALABR
+813 0x0000b6ff 0x0000b6ff   6    6         ascii   ESCRIT
+814 0x0000b706 0x0000b706   7    7         ascii   FILOSOF
+815 0x0000b70e 0x0000b70e   8    8         ascii   DESTRUID
+816 0x0000b717 0x0000b717   4    4         ascii   PART
+817 0x0000b71f 0x0000b71f  10   10         ascii   CRISTIANDA
+818 0x0000b72a 0x0000b72a   6    6         ascii   ACTUAD
+819 0x0000b731 0x0000b731   8    8         ascii   SIGUIEND
+820 0x0000b73a 0x0000b73a   7    7         ascii   VOLUNTA
+821 0x0000b742 0x0000b742   4    4         ascii   SEWO
+822 0x0000b747 0x0000b747   5    5         ascii   LEEDL
+823 0x0000b74d 0x0000b74d   6    6         ascii   DESPUE
+824 0x0000b756 0x0000b756   6    6         ascii   MOSTRA
+825 0x0000b75f 0x0000b75f   7    7         ascii   MUCHACH
+826 0x0000b76a 0x0000b76a   4    4         ascii   BUEN
+827 0x0000b773 0x0000b773   5    5         ascii   QUIER
+828 0x0000b779 0x0000b779   5    5         ascii   CONOZ
+829 0x0000b77f 0x0000b77f   5    5         ascii   HOMBR
+830 0x0000b788 0x0000b788   4    4         ascii   VIEJ
+831 0x0000b78d 0x0000b78d   4    4         ascii   SABI
+832 0x0000b792 0x0000b792   6    6         ascii   NUESTR
+833 0x0000b799 0x0000b799   6    6         ascii   HUESPE
+834 0x0000b7a3 0x0000b7a3   5    5         ascii   VENID
+835 0x0000b7b1 0x0000b7b1   9    9         ascii   ANTICRIST
+836 0x0000b7be 0x0000b7be   5    5         ascii   LENTA
+837 0x0000b7c4 0x0000b7c4   8    8         ascii   TORTUOSA
+838 0x0000b7cd 0x0000b7cd   4    4         ascii   LLEG
+839 0x0000b7d2 0x0000b7d2   5    5         ascii   CUAND
+840 0x0000b7d8 0x0000b7d8   4    4         ascii   MENO
+841 0x0000b7dd 0x0000b7dd  12   12         ascii   DESPERDICIEI
+842 0x0000b7ea 0x0000b7ea   6    6         ascii   ULTIMO
+843 0x0000b7f5 0x0000b7f5   5    5         ascii   SIENT
+844 0x0000b7fb 0x0000b7fb   4    4         ascii   SUBI
+845 0x0000b806 0x0000b806  10   10         ascii   SCRIPTORIU
+846 0x0000b811 0x0000b811   5    5         ascii   TRABA
+847 0x0000b819 0x0000b819   6    6         ascii   MEJORE
+848 0x0000b820 0x0000b820   7    7         ascii   COPISTA
+849 0x0000b828 0x0000b828   8    8         ascii   OCCIDENT
+850 0x0000b834 0x0000b834   8    8         ascii   ENCARGAD
+851 0x0000b83d 0x0000b83d   7    7         ascii   HOSPITA
+852 0x0000b849 0x0000b849   6    6         ascii   SUCEDE
+853 0x0000b850 0x0000b850   4    4         ascii   COSA
+854 0x0000b855 0x0000b855   6    6         ascii   ALGUIE
+855 0x0000b85c 0x0000b85c   5    5         ascii   QUIER
+856 0x0000b862 0x0000b862   6    6         ascii   DECIDA
+857 0x0000b963 0x0000b963   4    5         ascii   ,34\f
+858 0x0000b977 0x0000b977   5    6         ascii   :;<\f=
+859 0x0000b997 0x0000b997   5    6         ascii   E3F\fG
+860 0x0000b9e9 0x0000b9e9   4    4         ascii   TPIW
+861 0x0000ba1b 0x0000ba1b   4    4         ascii   cB8D
+862 0x0000ba56 0x0000ba56   4    4         ascii   G\ejk
+863 0x0000ba62 0x0000ba62   5    6         ascii   =m:!n
+864 0x0000bac4 0x0000bac4   5    5         ascii   x;{wB
+865 0x0000bb86 0x0000bb86   4    4         ascii   [B8D
+866 0x0000bc2a 0x0000bc2a   5    5         ibm037  J¼KLM
+867 0x0000bd00 0x0000bd00  78   79         ascii   ~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~$~=~=
+868 0x0000bd53 0x0000bd53  14   15         ascii   =~=~=~=~=~=~=@
+869 0x0000bd62 0x0000bd62  30   30         ascii   ~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=
+870 0x0000bdf5 0x0000bdf5   4    4         ascii   \a4\a4

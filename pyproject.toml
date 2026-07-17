@@ -1,0 +1,10 @@
+[project]
+name = "abadia-c64-lab"
+version = "0.1.0"
+description = "Laboratorio de preservación y port nativo de un juego isométrico a C64"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

@@ -1,0 +1,20 @@
+{
+  "source": "analysis/screens/runtime/cpc_mode1_base_c000.png",
+  "source_mode": "Amstrad CPC Mode 1 diagnostic PNG",
+  "target_mode": "Commodore 64 multicolor bitmap",
+  "bitmap_size": 8000,
+  "screen_size": 1000,
+  "color_size": 1000,
+  "vic_bank": 0,
+  "screen_address": "0x0400",
+  "bitmap_address": "0x2000",
+  "background_color": 0,
+  "screen_byte": "0x12",
+  "color_ram_byte": "0x03",
+  "mapping": {
+    "00": "C64 black",
+    "01": "C64 white",
+    "10": "C64 red",
+    "11": "C64 cyan"
+  }
+}
